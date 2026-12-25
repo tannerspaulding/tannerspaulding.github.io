@@ -10,10 +10,10 @@
 <meta property="og:title" content="Tanner Spaulding">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tannerspaulding.com/">
-<meta property="og:image" content="https://tannerspaulding.com/home/share.jpg">
+<meta property="og:image" content="https://tannerspaulding.com/home/name.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/home/icon.png">
-<link rel="apple-touch-icon" href="/home/icon.png">
+<link rel="icon" href="/home/t.png">
+<link rel="apple-touch-icon" href="/home/t.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap" rel="stylesheet">
 <style>
@@ -29,46 +29,18 @@ body{margin:0;min-height:100svh;background:var(--bg);color:var(--t1);font:400 17
 a,button{color:inherit;-webkit-tap-highlight-color:transparent}
 :focus-visible{outline:2px solid #fff;outline-offset:3px;border-radius:4px}
 
-/* Phone: the whole photo, then the name and links in the dark below it. */
-main{position:relative;min-height:100svh;display:flex;flex-direction:column}
-.stage{
-  --w:100vw;
-  position:relative;flex:none;width:var(--w);aspect-ratio:3/4;margin:0 auto;overflow:hidden;
-  -webkit-mask-image:linear-gradient(#000 80%,transparent 99%);mask-image:linear-gradient(#000 80%,transparent 99%);
-}
-.stage img{display:block;width:100%;height:100%}
-.who{position:relative;margin-top:clamp(-124px,calc(100svh - 133.33vw - 156px),-40px);padding:0 var(--pad) max(16px,env(safe-area-inset-bottom,0px));
-  background:linear-gradient(transparent,rgba(5,5,6,.7) 34px,var(--bg) 72px)}
-h1{margin:0;font-size:clamp(30px,11vw,84px);line-height:1.05;font-weight:700;letter-spacing:-.045em;white-space:nowrap}
-nav{display:flex;flex-wrap:wrap;margin:clamp(8px,calc((100svh - 133.33vw - 150px)*.4),36px) -11px 0}
-nav a{display:flex;align-items:center;min-height:44px;padding:0 11px;font-size:18px;font-weight:500;letter-spacing:-.016em;text-decoration:none;white-space:nowrap;transition:opacity .25s}
+/* Name and links on black, nothing else. */
+main{min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:40px var(--pad) max(44px,calc(env(safe-area-inset-bottom,0px) + 28px))}
+h1{margin:0;font-size:clamp(54px,18vw,92px);line-height:.96;font-weight:700;letter-spacing:-.048em}
+h1 span{display:block}
+nav{display:flex;flex-direction:column;align-items:flex-start;margin:26px -11px 0}
+nav a{display:flex;align-items:center;min-height:46px;padding:0 11px;font-size:20px;font-weight:500;letter-spacing:-.018em;text-decoration:none;white-space:nowrap;transition:opacity .25s}
 nav a:active{opacity:.5}
-
-/* The stage lights come up when the page opens, then drift very slightly. */
-.house{position:absolute;inset:0;background:#050506;opacity:0;animation:house 2.6s .5s cubic-bezier(.3,0,.2,1) both}
-.lamp{position:absolute;width:56%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;pointer-events:none;mix-blend-mode:screen;
-  background:radial-gradient(closest-side,rgba(255,250,225,.95) 0,rgba(255,246,214,.6) 9%,rgba(255,238,196,.2) 24%,rgba(255,232,186,.07) 50%,transparent 100%);
-  animation:strike .9s var(--d) both,drift 7s calc(var(--d) + 1.4s) ease-in-out infinite alternate}
-@keyframes house{from{opacity:.9}to{opacity:0}}
-@keyframes strike{0%{opacity:0;scale:.5}35%{opacity:1;scale:1}100%{opacity:.62;scale:1}}
-@keyframes drift{from{opacity:.62}to{opacity:.34}}
-
-@media (min-width:600px) and (max-aspect-ratio:1/1){
-  .stage{--w:min(100vw,calc((100svh - 150px)*.75));-webkit-mask:linear-gradient(#000 80%,transparent 99%) intersect,linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);mask:linear-gradient(#000 80%,transparent 99%) intersect,linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent)}
-  .who{margin-top:-40px;padding-inline:44px}
+@media (min-width:760px){
+  main{padding:40px clamp(40px,6.4vw,120px) clamp(28px,8svh,84px)}
+  h1{font-size:min(11vw,30svh,190px)}
+  nav{flex-direction:row;flex-wrap:wrap;margin-top:clamp(12px,4svh,40px);gap:0 14px}
 }
-/* Landscape and desktop: photo at full height on the right, name on the left. */
-@media (min-width:760px) and (min-aspect-ratio:1/1){
-  main{display:block;height:100svh}
-  .stage{--w:min(75svh,58vw);position:absolute;right:0;top:50%;translate:0 -50%;margin:0;
-    -webkit-mask-image:linear-gradient(90deg,transparent,rgba(0,0,0,.45) 11%,#000 23%);mask-image:linear-gradient(90deg,transparent,rgba(0,0,0,.45) 11%,#000 23%)}
-  .who{position:absolute;left:0;bottom:0;margin:0;padding:0 0 clamp(20px,8svh,84px) max(clamp(40px,6.4vw,120px),env(safe-area-inset-left,0px));background:none}
-  h1{font-size:clamp(52px,7.6vw,132px);line-height:.94;letter-spacing:-.048em}
-  h1 span{display:block}
-  nav{flex-direction:column;align-items:flex-start;margin:clamp(20px,4.4svh,44px) -11px 0}
-  nav a{font-size:clamp(18px,1.5vw,23px)}
-}
-@media (min-width:760px) and (min-aspect-ratio:1/1) and (max-height:560px){.who{max-width:62vw}h1{font-size:min(7.4vw,15svh)}nav{flex-direction:row;margin-top:6px}nav a{font-size:16px;padding:0 9px}}
 @media (hover:hover){nav:hover a{opacity:.5}nav a:hover{opacity:1}}
 
 /* Music */
@@ -89,22 +61,11 @@ dialog small{display:block;margin-top:2px;font-size:15px;color:var(--t2)}
 dialog time{flex:none;font-size:15px;color:var(--t2);font-variant-numeric:tabular-nums}
 @media (min-width:760px){dialog{inset:0;width:420px;height:fit-content;margin:auto;padding:12px 26px}}
 
-@media (prefers-reduced-motion:reduce){*,*::before,*::after,::backdrop{animation:none!important;transition:none!important}.lamp{opacity:.5}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after,::backdrop{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <main>
-  <div class="stage">
-    <picture>
-      <source type="image/webp" srcset="/home/stage-900.webp 900w, /home/stage-1512.webp 1512w" sizes="(min-width:760px) and (min-aspect-ratio:1/1) 75vh, 100vw">
-      <img src="/home/stage-900.jpg" width="900" height="1200" alt="Tanner on stage, playing a sunburst electric guitar" fetchpriority="high">
-    </picture>
-    <div class="house"></div>
-    <i class="lamp" style="left:26.7%;top:4.8%;--d:.15s"></i>
-    <i class="lamp" style="left:34.8%;top:3.2%;--d:.4s"></i>
-    <i class="lamp" style="left:72.1%;top:4.7%;--d:.7s"></i>
-    <i class="lamp" style="left:84.9%;top:4.2%;--d:.95s"></i>
-  </div>
   <div class="who">
     <h1><span>Tanner</span> <span>Spaulding</span></h1>
     <nav aria-label="Links">
