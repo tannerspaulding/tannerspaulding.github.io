@@ -1,5 +1,9 @@
 # tannerspaulding.github.io
 
-Home page for tannerspaulding.com, currently the Futobi Labs home (Test Print look). `futobi/descent.html` is the Descent prototype shown in its live window. Published by GitHub Pages straight from the `main` branch on every push. The `CNAME` file sets the custom domain.
+Tanner's site at https://tannerspaulding.com. Published by GitHub Pages straight from the `main` branch on every push. The `CNAME` file sets the custom domain.
 
-The labs moved to the [futobi-labs](https://github.com/futobi-labs) organization and live at https://labs.tannerspaulding.com. `404.html` and the `dataviz-lab/` and `datamodel-lab/` stubs forward old tannerspaulding.com lab links (any page under those paths) to the same path on labs.tannerspaulding.com.
+- `index.html` and `home/`: the main page, one photo, name and links.
+- `christmas/`: the Christmas album page.
+- `dataviz-lab/`, `datamodel-lab/`, `map/` and `404.html` forward old lab links to the same path on https://labs.tannerspaulding.com.
+
+The Futobi Labs home that used to be here lives at https://labs.tannerspaulding.com. The old copy is in git history (commit dd2bd34).
