@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Christmas Album 2005</title>
+<meta name="description" content="Christmas Album 2005. Jack, Tanner, Martin, Anya.">
+<meta name="theme-color" content="#1b2a4c">
+<link rel="canonical" href="https://tannerspaulding.com/christmas/">
+<meta property="og:type" content="music.album">
+<meta property="og:title" content="Christmas Album 2005">
+<meta property="og:description" content="Jack, Tanner, Martin, Anya">
+<meta property="og:url" content="https://tannerspaulding.com/christmas/">
+<meta property="og:image" content="https://tannerspaulding.com/christmas/share.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..700&family=Bodoni+Moda:opsz,wght@6..28,400..700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#0b1530; --snow:#f4f6fb; --mute:#c9d3ea; --gold:#ffcf87; --line:rgba(226,234,252,.34);
+  --serif:"Bodoni Moda",Didot,"Bodoni 72",Georgia,serif; --sans:"Archivo",system-ui,-apple-system,sans-serif;
+  --st:env(safe-area-inset-top,0px); --sb:env(safe-area-inset-bottom,0px);
+  color-scheme:dark;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;background:#22335a;overflow:hidden;overscroll-behavior:none}
+body{color:var(--snow);font:500 16px/1.35 var(--sans);-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%}
+button,input{font:inherit;color:inherit}
+button{background:none;border:0;padding:0;cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+[hidden]{display:none!important}
+
+#scene{position:fixed;inset:0;height:100vh;height:100lvh;background:#22335a url(p-poster.jpg) 50% 38%/cover no-repeat;touch-action:none;user-select:none;-webkit-user-select:none}
+#c{display:block;width:100%;height:100%;opacity:0;transition:opacity .9s ease}
+#c.on{opacity:1}
+.shade{position:fixed;pointer-events:none;left:0;right:0;bottom:0;height:min(66vh,520px);background:linear-gradient(to top,rgba(9,17,40,.93) 0,rgba(9,17,40,.84) 40%,rgba(9,17,40,.42) 72%,rgba(9,17,40,0))}
+.shade.t{top:0;bottom:auto;height:calc(var(--st) + 96px);background:linear-gradient(to bottom,rgba(12,22,50,.62),rgba(12,22,50,0))}
+
+header{position:fixed;top:calc(var(--st) + 14px);left:20px;right:20px;text-align:center;pointer-events:none}
+h1{margin:0;font:600 25px/1.1 var(--serif);font-optical-sizing:none;font-variation-settings:"opsz" 11;letter-spacing:.002em}
+
+.ui{position:fixed;left:0;right:0;bottom:0;padding:0 22px calc(var(--sb) + 14px);max-width:520px;margin:0 auto}
+.now{display:flex;align-items:flex-end;justify-content:space-between;gap:14px}
+.now h2{margin:0;font:600 24px/1.12 var(--serif);font-optical-sizing:none;font-variation-settings:"opsz" 11;text-wrap:balance}
+.now p{margin:5px 0 0;color:var(--mute);font-size:14.5px}
+.songs-b{flex:none;height:44px;padding:0 16px;border:1.5px solid var(--line);border-radius:22px;font-weight:600;font-size:15px;background:rgba(9,17,40,.35)}
+.seek{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;margin-top:8px;font-size:14px;color:var(--mute);font-variant-numeric:tabular-nums}
+.seek span{min-width:2.4em}.seek span:last-child{text-align:right}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:40px;margin:0;background:none;cursor:pointer;touch-action:none;--p:0%}
+input[type=range]::-webkit-slider-runnable-track{height:4px;border-radius:2px;background:linear-gradient(to right,var(--gold) var(--p),rgba(226,234,252,.34) var(--p))}
+input[type=range]::-moz-range-track{height:4px;border-radius:2px;background:linear-gradient(to right,var(--gold) var(--p),rgba(226,234,252,.34) var(--p))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;margin-top:-8px;border-radius:50%;background:var(--snow);border:0;box-shadow:0 1px 6px rgba(0,0,0,.45)}
+input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--snow);border:0}
+.ctl{display:flex;align-items:center;justify-content:center;gap:30px;margin-top:2px}
+.ctl button{width:52px;height:52px;display:grid;place-items:center;border-radius:50%}
+.ctl svg{width:28px;height:28px;fill:currentColor}
+.ctl .play{width:68px;height:68px;background:var(--snow);color:#13203f;box-shadow:0 0 34px rgba(255,196,110,.28)}
+.ctl .play svg{width:30px;height:30px}
+.tree{display:flex;justify-content:space-between;margin:12px -4px 0;padding:0;list-style:none}
+.tree button{width:48px;height:48px;display:grid;place-items:center;border-radius:50%}
+.tree svg{width:40px;height:40px;overflow:visible}
+.tree .tr{fill:none;stroke:rgba(226,234,252,.38);stroke-width:2.2}
+.tree .fl{fill:none;stroke:var(--gold);stroke-width:3;stroke-linecap:round;transform:rotate(-90deg);transform-origin:50% 50%;transition:stroke-dashoffset .5s ease}
+.tree .or{opacity:.3;transition:opacity .8s ease,transform .8s cubic-bezier(.2,1.6,.4,1);transform-origin:50% 50%;transform:scale(.72)}
+.tree .done .or{opacity:1;transform:none}
+.tree .cur .tr{stroke:var(--snow)}
+.hint{margin:8px 0 0;text-align:center;font-size:15px;font-weight:600;color:var(--gold);min-height:21px;transition:opacity .6s}
+.hint.off{opacity:0}
+.hint button{color:var(--gold);font-weight:600;text-decoration:underline;text-underline-offset:4px;min-height:21px}
+
+.list{list-style:none;margin:0;padding:0}
+.list button{display:grid;grid-template-columns:28px 1fr auto;gap:8px;align-items:center;width:100%;min-height:48px;text-align:left;font-size:17px;border-bottom:1px solid rgba(226,234,252,.17)}
+.list li:last-child button{border-bottom:0}
+.list .n,.list .d{color:var(--mute);font-size:14.5px;font-variant-numeric:tabular-nums}
+.list .cur{color:var(--gold);font-weight:650}.list .cur .n,.list .cur .d{color:var(--gold)}
+@media (hover:hover){.list button:hover{color:var(--gold)}.songs-b:hover{border-color:var(--snow)}}
+dialog{border:0;padding:0;margin:auto auto 0;width:100%;max-width:520px;color:inherit;background:#101c3c;border-radius:22px 22px 0 0;box-shadow:0 -10px 50px rgba(0,0,0,.4)}
+dialog::backdrop{background:rgba(6,11,27,.45)}
+.sheet{padding:18px 22px calc(var(--sb) + 14px)}
+.sheet .bar{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.sheet .bar b{font:600 21px/1 var(--serif);font-optical-sizing:none;font-variation-settings:"opsz" 11}
+.sheet .bar button{height:44px;padding:0 4px 0 16px;font-weight:600;font-size:15px}
+.side{display:none}
+
+@media (max-height:600px) and (max-aspect-ratio:9/10){.tree{margin-top:4px}.ctl .play{width:58px;height:58px}}
+/* wide screens: the tree stands right, the album sits left */
+@media (min-aspect-ratio:9/10){
+  #scene{background-image:url(l-poster.jpg);background-position:62% 45%}
+  .shade{top:0;height:auto;right:auto;width:min(62vw,860px);background:linear-gradient(to right,rgba(9,17,40,.86),rgba(9,17,40,.62) 48%,rgba(9,17,40,0))}
+  .shade.t{display:none}
+  header{position:static;text-align:left;margin:0 0 20px}
+  h1{font-size:clamp(34px,3.6vw,54px)}
+  .ui{left:clamp(24px,5vw,84px);right:auto;top:0;margin:0;padding:24px 0;width:min(400px,40vw);display:flex;flex-direction:column;justify-content:center}
+  .side{display:block;margin-bottom:22px}
+  .songs-b{display:none}
+}
+@media (min-aspect-ratio:9/10) and (max-height:700px){
+  .side{display:none}.songs-b{display:block}header{margin-bottom:12px}h1{font-size:28px}
+}
+@media (min-aspect-ratio:9/10) and (max-height:430px){.ui{padding:10px 0;left:max(24px,env(safe-area-inset-left,0px))}h1{font-size:22px}header{margin-bottom:6px}.now h2{font-size:20px}.now p{margin-top:2px}.ctl .play{width:54px;height:54px}.tree{margin-top:4px}.hint{margin-top:2px}.seek{margin-top:0}}
+</style>
+</head>
+<body>
+<div id="scene" role="img" aria-label="A lit Christmas tree in a snowy clearing at dusk, with snow falling"><canvas id="c"></canvas></div>
+<div class="shade t"></div><div class="shade"></div>
+
+<main class="ui">
+  <header id="hd"><h1>Christmas Album 2005</h1></header>
+  <ol class="list side" id="listA"></ol>
+  <div class="now">
+    <div><h2 id="ttl"></h2><p id="art">Jack, Tanner, Martin, Anya</p></div>
+    <button class="songs-b" id="songs">Songs</button>
+  </div>
+  <div class="seek"><span id="cur">0:00</span><input id="seek" type="range" min="0" max="1000" value="0" step="1" aria-label="Seek"><span id="dur"></span></div>
+  <div class="ctl">
+    <button id="prev" aria-label="Previous song"><svg viewBox="0 0 24 24"><path d="M5 5h2.4v14H5zM20 5.2v13.6c0 .5-.6.8-1 .5L8.9 12.5a.6.6 0 0 1 0-1L19 4.700c.4-.3 1 0 1 .5z"/></svg></button>
+    <button id="play" class="play" aria-label="Play"><svg viewBox="0 0 24 24"><path id="pi" d="M7 4.300v15.400c0 .7.8 1.100 1.400.7l11.700-7.700a.8.8 0 0 0 0-1.400L8.400 3.600C7.800 3.200 7 3.600 7 4.300z"/></svg></button>
+    <button id="next" aria-label="Next song"><svg viewBox="0 0 24 24"><path d="M16.600 5H19v14h-2.400zM4 5.200v13.600c0 .5.6.8 1 .5l10.100-6.800a.6.6 0 0 0 0-1L5 4.700c-.4-.3-1 0-1 .5z"/></svg></button>
+  </div>
+  <ol class="tree" id="orns"></ol>
+  <p class="hint off" id="hint"></p>
+</main>
+
+<dialog id="dlg" aria-label="Songs"><div class="sheet"><div class="bar"><b>Songs</b><button id="close">Close</button></div><ol class="list" id="listB"></ol></div></dialog>
+<div class="sr" aria-live="polite" id="live"></div>
+<audio id="a" preload="metadata" playsinline></audio>
+
+<script>
+"use strict";
+const TR=[
+ ["White Christmas","01-white-christmas",140.6],["Blue Christmas","02-blue-christmas",147.7],["The First Noel","03-the-first-noel",159.3],
+ ["Winter Wonderland","04-winter-wonderland",106.8],["Have Yourself A Merry Little Christmas","05-have-yourself-a-merry-little-christmas",169.6],["Silent Night","06-silent-night",101.3]];
+const ORN=[["Red","#d8232e"],["Gold","#f0ab3c"],["Green","#1d9a56"],["Silver","#dfe5ef"],["Copper","#d9703f"],["Blue","#3d6cf0"]];
+const ARTIST="Jack, Tanner, Martin, Anya",ALBUM="Christmas Album 2005",NEED=8;
+const ENV={"01": "00000000000000000aswoqrswnaesmffjegeehffilprkhlmnmjmmkhjkefjmjfglstmaackkcpoqjmoqunjnztkrrm8865700000000025200100100000006qulrqrusknspoomqlinliksmponiigfciniolikqtunjpcbgcllqqqnsvtniszpktqqk8530200000041022365002001000000gurpvxuyjinpnvtkoukldenokgkslgltpilqppgkuukmpdgnfiofonrndmnngloswnkhvunkc9b100000001022013010000002019mswxknrtsmqnmnoslmmljmqqnhnlmoknrqjotsjomnnpqkflnerpssrqrsknimnsnlqvpkqj9af5152466120042200000003jmhe8664100008310094639ifa9dqqie632230003101009b890ce646hukjga65844502b7000b611472103one53000027442330204fba02se7qzmc6d9633000002m720zn804jr09zzjb4100000000sr100l830f8105yzhfi100030005g9594bni006654gyzqga64100000012000580094f00zzzqf73000000000dk74zzo753450kzpieh2734200002d12cztm64vm94zzqkd8404200039q73elga457554mukea5c6940000d2000bba3ek369pvrnfhmgdbaa002024249uxphhb100xvqlfe878100000a5007id64b700qzwnkic7741100277440hojgf3006mmideb59cfzzlji8636hklcd97a7agnromorjhgccb7fj99cjgnhikacaqosniphdfeegc85jh9hhgfdab8g9krumqqhikgilggkiridgfaaddcaccrnlfjeedeac9b9ebaeipkjjjqzemzvqof7898767747cug62zph66jgbaztsheg76b866599m855ia3cib7acqxmjh883e784e3ajgeabpj8eggfe5uwoied58460532grjcagw445ick4squplhhfgkfbhbagfahddhg5afcb7cvoklha71443377fndgd9uhk7dka6tzutia9c96549a7hpcdrtiffdycagzol676455345436ozd8oa86a5576juuirkgjfkfjeiemdnflnsgiigigikpmjbfckahcegemmjilmmjigmaiatwskpjfldfggchejfjenlunkjgdjbqurpnkdnddmmlncgdcfcqmqnmhkggnvsle8g96g97ea6d79hhcb48skfipxrlgndfiehfca9ic764phihe86b7vyqkni8i96baabgfeackfbhba529pqmgh5db7ed9c8ariigbkhi9cn76fzzpkngaa6786654ff99vgf99azmmjzja78642443438jzjeax961ek4acojnhjigffeaebeigbefqmkfmldg8dlqhbebbbbc9bagmnedgkjg9ikxdbqzrnbb7432234027djoawoibb6i93pzsnhcabd99853866c4zsk8edzl66zvqcfb87546566bsqgahbbd89546nsphjghhfifehhplkkmolgjoqmikstticecagdae735id84jvoqih9974ewshjjadf9e9695dd64qqjld9hechytumgghcbd9777gsibfosnigge89uijf6ia5ednxkbe4883droklded69jqsoflhebbba7cbeb6agjiga9je9dsnmhcdcgadee87c597bumhnhfdcaloqrlghec6c9dacbeb56jciib9d59kxtmegaac38a3295586erfiedwumtzql9965744554bec8azsm67owfbtzqm9a368367469yljbbcb6cf2304orhoheg9320143ac38joihafjh98lzpfab64c7959368qm85iu669klhgiytkongfdfge9jddf767j8979mzfltzyjfj76c33665ec6e4szmggezykrzqmcf657456634bsnc8si87dcjdgruxtimhidhcfaecb8eajmkbekgfcktukfega9f4853arningpif579356zztfdca78548245gjf6fidbbbc73jqvwocl6dcdbddd9db9ckm8i9hliejsupjjdbfbkqoifh8888plga9mghhlzzsqmjmhjmedmcgh9ainffbad9cflvqniihbhh7acbefai98pkfgifagazznnnhhgddghdgcej9bhlihelkaftrlhca97ab88a7che7ceqjkjhvcdvzxqogeedd8eb69ceff96ccb9c9kstfhicehdea8acae98b88c7799fflsmdjhdhd9caab7cbi57574940182450733464deab76495785551a2056emqqpjenedhjdhddb6843565655zpmzqmllhiffelfa988b6a958bcejysqteg96ab649826859a89346568ijotsqrmlgjjeg8d9aac7c7gad9ejjosnikcdkfbe83ab89556omkfff939nqmfca95a54767767625jga7bc848mxomi9ae54b416cbe98ilbedbk99amrsmheid9d9a579caa5hnkhggecaatonlhfgac9851620241343333101000000000000000000000000000000000000000000000000000000000000000000000000000000", "02": "00000000000000000000000000000000000000000000000000000000rrsinqqig9108fg35400006ec1000kg1pssqd7da522ioei709slc5c96350000002ee76207306lusljb89fnljvl7475fb609b842001434tujjfgmuwnhdcb550dgdc7kqlre20gppghzuppg05846broil5540008cc7300000kzzrifekmkhjxyztj95844frupkddg60bkhhdscbb89cwtpma78pnjbjsqnpc1359emvwtja9562dqmmchc2cfgjzpml8ffgjkhktpnqmi407ezwlkfcqgd8slbc666oa9eonosp26yxg76ee75014200orieeb0ea70lmlhab77212pwkda90hg48iokgg400km5lsqhc8ijffajjnkjech76ikkgld18ke4gqohdihadbfcsyrdfddijgksommjb72885uukf511uia4a864509hhifzulnljttniponkindb876rug9505id9gszzc9acggjioie8764j895lqjtsll600mzjhc789200drljihc0004ptfd8400000iyvvusg207blvpqkeecmlvlnorqnjfcbeeyf8640nah9jpuqxqpjdfcypgh74eui88ebdfc2a000lzn94324005hmjmjh9cdhkorof701rufhuutwtkigad7ousi9bdkb6hfme95000000zzvlhhlorhdnxsqoe8cc67lyyvi80dc5bmsjjaablbhhkph7532qa837c8a8102008xkfhf7ab28fywldc53lloouskd84bnc668952000300hzzphmlniidfnc876ffhfhpzrl852gse8hvurlnk3579lzrsjb2d821b742300002jzzvjc8jxqhfstrstff786bwxunh9c527ksohmljg8deuxqe760hshgrypnmf25862jpohb6commpwophjcbaifbuusj96eutplmpnonhglfflywnhc9ak98bdgkcjfijm6nzrpbf7dgfa7dadc55ae85muxlhfb5jh9cjihbbb8c67golc400inhljniljkf7nk9qvpk9a5hjgdkmmlghfdhfguwqkmjmwsllfbadb8affdiozsnljhlnibhplkiljceb6ntif823pld79aa8c7dmjcgxtlsusmrkfgglmmoha5e48ykc7517knrwool9865eklovef79dafgfiojlsjb3000lvid700nla1kkh96100000kzk9700ihakmqphe775508ztg7433npjenwttrlfce8fvvqpf87ggdbkglfgf8200oxsk802fpjmosqrxornibinzxria78ifa6dgc63348b1jugc601vl50ab661002001zzof300a00ehhd5200000hzykejkjoe99fgefhgjkd79vvjnjiigbeknrfihb6b37nlfaddnusj9b94c949a6aauyla53289633kpngf43305uzrgbb6kh9aaa893015327vtnsh8giinnpfdf750754jzwqa5edwrhbryrke4050jhkoppd060002b853000004zzvsszxzzsfhtoopc65954uvpmghkhakdfgjf585g75krte9g6cuvhjvvrql636224zxto815334afkddeb6105uvqkhcgipmjirqqpmha710srssmikvpouqiib75667akqmic96mtbcdjed9300000fzthc502800fmkfb900000gyjd505hujhojrro600cn6cqpeb9mjd8abllmmoijmhhptrfhfjekb7cjfcglb4glhkoqk8edkngeiqqkc9db607rxmk800sla5687556chiifvvrrrrrtvvkkjjfmfb7317mkf921dk65dwtpf86bidfjzked766hfdmrjglisd207kxi80000304kpkilf4000jmrlc8000003oxsupk00005txoih9ctjnmntommhbfg8bmpkfb24ie6cptvtwhedd7ozkl778noe7ffcee50200arztf4445005hjha8caligoyxhhbhowrjfwuutsb7afahpyrg65grf6mihce270000fzzo879qvriivtsol9hda5mwsvqdajfkdljifbdfcg44iuoi8chwhe6bcijd503100uzuia31g65ekpnhdd31202zzsif69pj94ffc86456863izyilh9dfcfeimfngc4457zxo768jrpt9txpiokg6051zqrnia73006gb34300002rzsk95fvttmhropqkkihbcxxrppiifa82biieglc872jspk845cxlmrzvonma1773byzpj766589f9mjieec889nyvmkgfutnjjpmmojc9754xwvqsinklgqrkigig799fowkhd75ftkcbbc98bbc8806vnec9701000iigcaa0000atgd830gvqffqmleh63gmlcwrib8acfg9ckmnmkkebb9mztkcgmousqniibdd79ffgktprjjnnpiaaniffgi5270grkid33rme6bb968aenfdhztnnuspne14jfnlmca762ayjf9309oqtrroiada8gccfzsfc69injibgdokgkc000gzph731jmd5akhb42000004zshaa1fjn7ksmhgd87563xwsj843nspilstvtn8ea55hzqvrdgd7jnhnlgdja7007ppg746jpjmitxtqfgldealztpfihpi9gcgib977bieforkf4datkd9bbd51001000ozlg6408706muojc22422000000000000000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000", "03": "00007a01flomhhaib750550fedefgfbdkabeinjgge9a7679610d49ceehbbdb4a4htkj968cc7jhecgtkb43000000000vjjimknnmnusc7okgchcaedhekc9hnhjnglkk45c00dggc8b80002461bzpicdcbcjhdd50000000000d40dhzzqpc7502ge722khffcihkol7127nngeffd7670000huighfeafic2201negdedbaia2000rlhek48003000skmtwpbegh00000rnhgfbcihofg42hgc7aabea10003mfa7a2588b941gzzynkjh502000000000000000009jkebb996b5000izwprrroniieh85eriknmidcfggd6hehhfacjc66666zzqtnnoqvnhl882kica766774357mzzjighgikkj90iqqpplmjgjmle88mreomikhimmoqpnihbb867671000bsssrzzvhllfd74lljje733585568nnoljjcmgne339msqmmnkikjmlibzsnlihga9ipe45njcbdf853105aipzuoiiaaiba9dahzrfhfd833212kzzja8b8e407dcgzronkhmiinmhbgpzifhigb7646654gnijhfe9ba6429pzztmidgeegfa20001112000006jfagbcb869g6a8ezwtqstohihfdecirrqllkibikggekhaba9cfa6658irsolkjhhjwicejrym5774432246bpromcfnhegtjaelvtnmkjjfhjicdbznhlhfiedadhhghhhcdfehgba7cgkyrndb9cjmrutmpvpld4223922317jhc6426600000uwsmmolkkgkiiilzwktflcf7gfd46ijbcehca86000durllifgggrjgaezziegd95495000ztipl9acb9550bzwqmonjkkpqkhbpzkohffk9d7845hjbcaaa89a75446vzzrlhlbfcb502000000400000013aadb641677640zvttmomijkf78bgvokfkiffe9953bth88556898b309zzyphcachi973bgb5220000000fzzklkfcced454ezvuojgkllplggijqufhgffcjhiegllgba9676775008qzqtuvtigfgogcbf233230069449fhlhccfjhjpj5aztkiijghjmlhfjslohfggbbhgf55djkjb98ca54744cxokhjjnnnlhdgqzxjhb540000006twpplhmjiklkmoxpikiihilpkjhgzmb62212174300tsjff542200005myzytopkhikc620hja45cef93105dhd998788530329yxywtgbemie69aqxnh8bgc98b69mioqpmkkge64789prtvvstoveig77bcc96665444326zzumlilb842206wqpmmhfhjjlmklhoxirgfda667438skihj8a590003fvnllptrmmmd784bfb710333d7599bkcfcdca7defb4purmlilknlmnlkfzpmlidc5552237ojeb7acegfb92axttspgc9ia7d6rzwfhda5121000czzkia7d000000nztpmnlnoouojgbdusa99678b94232mzzxsoom896768xzvpmljf8413686420000000004efaaac8698bf9hmzztrnlgcjlc89ahjbbcglhhfijgenjmiihfd99686evzopkikehcmd8drzf79643231447zwqihenfdg6c98ropjkmkfmikffeavrejhhidbcb97ngad9ecbca8b99ivwvsqroqene964ic8430110332003rgc6526200004zzsrpnlimqpnmjxydrhjigjcghb5befe6bb6b72008vpitmifecc9ehactztde56530000rzrqichaba6108sytmfgkmokokhexthda6886653469tjdb775454437ovzwtnmhcaafhic51032210000009ruql9414cbb7bjvwojbglorujfcgmwrlcdedbetxxvpmg9987acbb795fnzzwtoi9dfilgcedhhijjgfb865azzmmmjkghhjlkkqmlkghggmigcabhzzlic8778ifdc6mlrjg95321200lzwmhkng8fmpplhqnnidaehea436cnlic88867c4005wuwtljooqoica6kzi96312333201vpnjkilpmkf617toica87768ddcazzqilegljgd730nrqpiecf484331ortonmedgkkifcmzlfh964477533bomid420121003fzzywxzrkfda734rhf658dd9ab88ejedbh9afdcc8acuspqsqpoqrplfdvvmihgcecfeceflhijjfkiihiifgozxuokheficbadklkkgeefkknlirzzkidddebgedcbnxspmnpokemhkg9uyqrjjhjjiefidqlicfb8bijideguurqsvskjilifhesjjfllgd79bdgeomhd8887e9100attrpnkkmiklmoouvnnmbbdkgc888hmjhghgdfb523gzzuogbb9kj9ckeuzjeigh7632000wzx8bfjqg58644zuqqqonefijfcgezqmnlgd96a789gkpije9aa986558mzxsrlmnopli94555643321003eja8fe5a636656adzzyurmolnmhcchinfiknkdbab787cyomjfec788a96nyuuqlkedgee95izq8c624343346vzsskh9gcfjba9wtojkiggjqogjhmxtkjimmkigfbglehhbcdd9877676rzxtniekhgpspnvxh64259cfic87algggb95610000nyuqkpknkoskkgjzylripjnbchb33fokjgfc877400oyxvrrnijebfg9ezzfdd743322346xzsvxme8797122zxqmhkihhqqljgmszmlkhbd78310ki8bdbgjgc9535utqllnkhee7fhida65600000100100234543345420121211233222344223343223443234555458898880000000000000000000000000000000000000000000000000000000000000000000000000", "04": "0110000000023jg84103210200004101000071037gujlpntnfbg9egvqoldivkc776625c8itsrllqknrgd621cxsrghikid43320b66msnkonhahontlhhddmhijehjhgfhhb5656ottxsfb853eokd35otoleig866100000174200339sstzzpf4ggd68lqwyvwzrkokjfe75eeaiorxm8ee7ji9fgtrqrpjiinsk9vi960000isvrj4dpruwsgjlic7670035akhh98rzejt785542qui949wc732105493eokmnigimqvnqmjiooljdglnghkdb98hjkpkif7qdbrnsng86ezyrihnngc73100200ezzzydhc6a4emmqqikqnpliiofbea6kcgb7qnnj88abhjilk4fgwullheie87631014339c832980blum7jlinqqka8ktutuupmmk9isnfa9gb57aghdhnhjnfjglmkqmoog8drciqg60010aioood7gfqrvrb59ba33000003mkg89aq9ume62000xwgc83pwe822002l307m400qd0fv6b6511azzukgohcrqb73300jzrxqfb60gvhehd9bquqldjowd931002rk7nud72e8agc420000zzzmhidcpyafd8002zzsj636cdzkgheghhzvpicbme867400njhso3000007030002asyzzpjefrzrofe865kvsd106goia8dklpookpnqopmhg87554a56if743cackose43h8fsvpc4de0iszzzcdfhtmjf72105lnnhlmeeruje9bjf6553203gbennnlfspklpqrjllkptumigjjdbcfe97loklrsgddmdmygillllmznnkahkb986535miivxxyllnehekhoiidmtmedc8ba786666haevtsmfgj7dhtvwrsiuunqgda62000000828mh924na3mutq86ciqlij5fqvwpllhqesmhkhea8c55lpnpg5ifagc9koxqpnpmrjjtijlh630000qrzsf58hszwrkgg84ccb10265qsoe9gqbapjf96243xzkg86ieda88645bcajb974di6fxieedcfizmkggjvmkfhffejjdfsgifciggpfc97cgeuriicepmjhggffgmmjpnjmhffdgbdigeffounkifhhfddcbbejfkpokgchhehcegiefdlolighomighhhdhhdholebknfiidcdhd9fgd97juqkgfbaabfbclljbbd74ipljikiedggb86ltqjgdbbcmrnqypliig8dee99787atllg8b85agidgjdbjrna7esmdocd89798vtlgagykifdcdcchceroofbaa6jpf66746lzzvlfnqgxzkd6510fzyxnfj73nrnihgeixzwoefuld876204balzoc42c19soa60335zzzjnnkansni83104lptwda98bqbejrpqpzxwmdipc981100346ss90010099711532vzzzc5m689jfb554hrwxf16jd9347fhhflpqolurjliefaahc6flgd8bc77bqomcbhtsvne9eb4gwonqzxk7qpqf57728eornpnqqwwprgflid98965ccainqqkioe9hbipqqmhuzonddlrieafaaakpiywojeai98qbjiojlmzxjea9sgc53000792rzsrmlvijiptslljhqsnoeigiee4654697htsnbdpohqa9cnkiluynig7cb9653107e6bga637og3rzzzullbbjlfcinuqtprmrnpmloojb4ffjstpf65ckjpohckwwvvtiikouh8lm820720ksvwm97jryvthffb6a6501276nppicfsckzjgd755azxld7albaa6644kd66pzh7a5637szzvtki8eckh98h9576aaaingjykpgihde842344410455735yjyzvtkfc9749d9b9g9bcbcb759efd8c9aa78b64b3341014253100100100000000112111300000000000000ryvqnkd00000000000000000000000000000000000000000000000000", "05": "00zyxskzzzzh977373338bchqgd93069748205a8bedmojkjpvosnpokkebbf8akhkifnmlqomuntble43ec168cadjgdc75hcrvmg00158556afdeb9b85627ffhggmolffhaba99545557787677879abcazzwjutsrwmenlfehceablmkknnjhkd6c25a5401057emnnnlulkjjjhigcf9fgcfgecgomklojbedaejdnqcjjkjhihmicaeeavrl41jrzzzsmgbcdhlb8dccdceffggggggkhfgiffefgffeffdedccba9ba6prysfuxurnphgloihjfmklpqlpjoealijbhda61sqqqmroomrxhifkghffhemlmpqrnnmpnnnmkhgfgldafauktnwqnifdeacaarqf514lwrrwwklnk9sh5dclmlkceegllllkieflnmljjhidfieddedcddbaghfhgsrokkzvtmilkgbb98acefjhghedc8779bda0oo7000cifdmoolkpmkimqlflnhbcfgglpoopqr0omeedgeb999998878cba9cdbbccbcda48742fzzylkebfffdba9999aaabaaab889ejjga100000000zqogvoejmadikgggheghj9ilkgkjoqkgeb9967thlfhqomllxuttopolkjpgkkhilvnmmljggdieg7rcb9piplfff9g9bcbb98anwussqomkkhb9688cceaiihjhfcbhekljhgjdgeefeebdeeeeeffeeedcccectqopmurrtpqnjdflmh9ailnikiljc57jmlilfebjmlgjomiimxvosookmmfpfcfjlmrmonqmjjkffeggbbgaaahhhfgjjompojsneecnrrtwsnega7568877dfhjkjifggjihjiiiheiheeffededdba987889b7zzytltstutmdc9nlifenmfplgeekl8ehdea8750vnihspqhnqpwyvmkkihijikemmkimpkknolkpolkjkb8b9bjonjonfmglkklxywurled87kkkskaqphkg7dcjkinktyttmnnijgiiiifhfegeedeikokkjdda79b9fjbegmfejfc96dekiginheiilifc79bdfdlh2000000omlffdaa437322500000000000000mfa999777wzzzyvppkmqnmimgiba8652700003721010007zztqljgb9hdb6763513000011446654000000000005rwymkqkidinamjbnb79e7bb8b96dsjjnoumtvqxksrnohioghinfageaachihc9voqttsr78f79ehmfdimdglntmosqehiegigrlpvvqwnpqlecggdbdceedd99biffdegaagklnijfc9kurpppljlkiifgmkmdeggjh6ijb6849320fzqjemh8b9gghgd84230ceabgkfg8nkhjegesplpg9766pkjkljjhjofhiiea7npomkigflppopnjgbiponnmmjltljeegd84feb876658zztjojcgprrospolommhdhga39rkmlfd97hxxvvpqlhojohhmicfbcfmmgfeftrrkfc966llpnkijkjojhjlqqststqnmhibdmpopsttplqrmklheeegifgjgimjkkgkofhgmplllhifjlmlfcfhcnpsrrrsmlhnj6dja8jdjvzzs67mvtsklikdfhimpkifbhplljdhkdhmspnooqosqnjpuutnmkginpokkmfda89a63rtmjifhkrwtnd87iifeb6334678644311000000000000zzzytzzzzwqhkffebdefdefgde20qgl00000595308ghknzwztponmfhd99a71ad75ebddhhedsdgjhkkijda66896847yrpiejea9673202000a98fe9cckgqmrsqpqpnlhfdcb89892000000000ze00pzzzxhddacbb99qoomomngd9lli743103vronijohlmzyuoojmjke8bdb49hle9ceefgfge20vdc78da312233221000zzzwtqlhd9c77686626xvpptolmnhpmmgjddcda99ba727818300000000zzzzzuqnphffcba976gijpusja93ltyojjec02uqmjfkkffjwoizzytbkcgb64599975567889631kzyupqpldhfb8aaa9a94zwqsqojdturnqkea8aage7267688onlnmlklolmnkkgiwhd12000012499gfef7vtssmtzvwonmiiiikhiihifhhecb987505zuolmigfkiplmlkkijgeb87564667660000000qwsooonkjiihfeca987765420000000000001zzzxtjhhc9976532322222222221000000000000jgb54lkfd2000000000ijnzythcebpdc154540sklmnqooimssoknijhhjccbhhdcjhghpqhkkjkdf987sqpmonjgmkfeghedbbitusutrporrrnonmonmlfkfihhghgfhmlmkjjikhfighghhhghdccbbbaa99a8yzzzuurprqgje9ea6dhcipnfheb7biwml000015uwrnmrnqjosqpnilhgjfcflh9dcccffe5hnnic1amihnlihfopijklgfgdffhqnssj9afc9aaaaabbcc39fgefda96hnllmjmjijkhhggefgfefda999a9a601xrnesxwxvphgdgieeinkponqnppkloge475488xurptsvprmlihjiiehoeicidimmpjpnikjlinsslonqoomkiegkjhknligjmvvurnckkousrrgkmrpjtlgfcfgegfjlklomonnsmmjiihijhhijihhhgggemlje6osrnlmjjce645enmke30000399acghhllkh90bqzwnmjkhhcd98dlh86iol9hgg562gtsi9eyp7jzzqfxxr6c72419e3dac100870000000000000zxtpmhfba6ooihhdfbd89440000000000n65sekf01008f0000mllef7jecgmljllc000566033ak46681000007ibje6mllfb20000000000000000001koume99ab98db436a8a99f2lnicdjnh3gigg9a96877cfgcd000001d8985593000000000079dmtihird521241137bca9850007615017638bbac64699bec8651205b50be207ef75aiidba858934262000000000000000000000000000000000000000000000000000000000000000000", "06": "00000000000zzywujgd96422110003zxje60zymkb99887c8zzzxuqpkgfccbaa9988977665554434000zztrmiggd9654432ilazre862zzqlfcba98iazvmigfhdca998876556553222221000000000zzyyxrqrpd4002233000000zyrjf843d400xzzxpe865331000000000000000000000000zzyvtm9583110000000004744zzpge8777501zzuummjihfa7534342200000000000004300zzzzztmfbd9877655544700zzzzzh4000000zzxjffca9877652000ztb9a5xzzzwibaab82zznfa989997631786zzzzk4zsfca98866cazzzzzvvpmkhifedcbbbaaa9998888777750zzzzzwhilibaa8776544432100zzzzr833300zzzh887765434220008zzyg72zzuhc810010lzzvmfaaaba985174gzzzta4zvmjebaaaa9a2zzzvsnmifdaa888766565754433322240000zzxxwjcgje7310123200015zwjb71000000zzzzk87567454610007k43200zzmba5220000zzzzzvnd9766632111100000000000000000zyvusf63100000000000000000000000000zzzwtmkgfea8rse996420930zzzyvk2110000zyood7554420038100zzzwq8tzwsoh432304izzzzuhkmchhellgggkjjigfmlfdedccaa9ftkheegdddbezzog97ecca8a98877a977655oifddbgfbc73nmlkkinnmkigxzkedada9988ggedbcba9a89zzwgb63jkjhdcaa999aa98834zzywtwsqomjklmjhjhtsjofnsyinfjejehgfzztqnljgedeczvjffdflfkehfeeddcdbdazytwtokijihedegfjjgunhfedszzpiedddcgcsnjfedccecccbizzhdahnjjfdedccb799887ozzzzusrromjpzmjnpnqonmlqnmijhiihfffizwsnjjjjihgisjljihljffdecccccbccdgdzzzttsrmljhflljjiikkjjijzzoiggfeeedduzsxwsurqqqppxpmlkjlkkkjjihgfffffgfd8xzzpvsmmmkheedddddqmllhqtusjeeeeeddezzytqmkljhgfggffffyuqnjioztqojhzqghfwvuonkiggggmumihgzwopngwmigffffeeffzzxxxwvrqnnnnpvojkkkllkjjijhhghgggfozztyzsprpkljgfefffffggfeezyunhfddddcxzysrqppnmljihggggqzyomjjwpkggfqsgegjzvqljjjjihglxlhghxwspkhsnkiffffefeejzzwsqomklihhwujhjhghighgheeeeeeeedeezzytrollkihkzphfffijkjkwmigfffeffeezzzxqigfiigfhjuiilnmkonlhwpiffeeddddfzzztstprpmmlijunjkknonmmkkjkgggfeeeeztnkmkjjkkklzwoiffgiifffdddccbcbbbbzzvrpjmjkghfqznhhefjjjievrmmmgddeeeddqzzxmghhddcbimdeedzzrnjdlwpmlifededbowzyzsrkpjoklklgjhiiihfgeiefceddddcwztqrqmomnmljjkhijihijgjihhihehffhhggigghghgheggegggfggegggfgfcfeefgfdfcdfedeeacdaccc8ba8baa9a97a999a86958876773664554132531000000000000000000000j00000000000000000000000j00000000000000000000000000000000000000000000000000000000000000000000000000000000"};
+const PL={"p":{"w":1080,"h":1920,"crop":[0.20277777777777778,0.07135416666666666,0.7972222222222223,0.6083333333333333],"orn":[[0.36409,0.52379,0.13855],[0.6314,0.4784,0.13237],[0.43259,0.42054,0.13727],[0.56762,0.54653,0.14211],[0.53937,0.33701,0.13489],[0.48618,0.26707,0.13138]],"star":[0.5,0.12695,0.12525],"orad":0.098},"l":{"w":800,"h":450,"crop":[0.50375,0.057777777777777775,0.80625,0.7933333333333333],"orn":[[0.5927,0.68718,0.19443],[0.69024,0.59629,0.18782],[0.62302,0.53287,0.19267],[0.70861,0.74363,0.19583],[0.67042,0.41168,0.1893],[0.64671,0.31956,0.18449]],"star":[0.65296,0.12203,0.17579],"orad":0.088}};
+const $=i=>document.getElementById(i),a=$("a"),RM=matchMedia("(prefers-reduced-motion:reduce)");
+const fmt=s=>{s=Math.max(0,Math.floor(s+.001));return (s/60|0)+":"+String(s%60).padStart(2,"0")};
+let cur=0,seeking=false,got=[0,0,0,0,0,0];
+try{const g=JSON.parse(localStorage.getItem("christmas2005"));if(Array.isArray(g)&&g.length===6)got=g.map(x=>Math.min(NEED,Math.max(0,x|0)))}catch(e){}
+const store=()=>{try{localStorage.setItem("christmas2005",JSON.stringify(got))}catch(e){}};
+const allDone=()=>got.every(x=>x>=NEED);
+
+/* ---------- lists and ornaments */
+for(const id of["listA","listB"])TR.forEach((t,i)=>{const li=document.createElement("li"),b=document.createElement("button");
+  b.innerHTML='<span class="n">'+(i+1)+'</span><span></span><span class="d">'+fmt(t[2])+"</span>";b.children[1].textContent=t[0];
+  b.onclick=()=>{go(i,true);if($("dlg").open)$("dlg").close()};li.append(b);$(id).append(li)});
+const CIR=2*Math.PI*17;
+TR.forEach((t,i)=>{const li=document.createElement("li"),b=document.createElement("button");
+  b.innerHTML='<svg viewBox="0 0 40 40" aria-hidden="true"><defs><radialGradient id="o'+i+'" cx=".36" cy=".3" r=".8"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".22" stop-color="'+ORN[i][1]+'"/><stop offset="1" stop-color="'+ORN[i][1]+'" stop-opacity=".62"/></radialGradient></defs><circle class="tr" cx="20" cy="20" r="17"/><circle class="fl" cx="20" cy="20" r="17" stroke-dasharray="'+CIR+'" stroke-dashoffset="'+CIR+'"/><circle class="or" cx="20" cy="20" r="11.500" fill="url(#o'+i+')"/></svg>';
+  b.onclick=()=>go(i,true);li.append(b);$("orns").append(li)});
+function paint(){
+  for(const id of["listA","listB"])[...$(id).children].forEach((li,i)=>{const b=li.firstChild;b.className=i===cur?"cur":"";i===cur?b.setAttribute("aria-current","true"):b.removeAttribute("aria-current")});
+  [...$("orns").children].forEach((li,i)=>{const b=li.firstChild;b.className=(i===cur?"cur ":"")+(got[i]>=NEED?"done":"");
+    b.setAttribute("aria-label","Play "+TR[i][0]+". "+ORN[i][0]+" ornament, "+got[i]+" of "+NEED);
+    b.querySelector(".fl").style.strokeDashoffset=CIR*(1-got[i]/NEED)});
+}
+let hintT=0;
+function hint(){
+  const h=$("hint");h.textContent="";
+  if(allDone()){const b=document.createElement("button");b.textContent="Play the game again";b.onclick=()=>{got=[0,0,0,0,0,0];store();S.orn.fill(0);S.star=0;paint();hint()};h.append(b);h.classList.remove("off");return}
+  if(RM.matches||!GLOK||a.paused){h.classList.add("off");return}
+  if(got[cur]>=NEED){h.classList.add("off");return}
+  h.textContent="Catch the gold snowflakes: "+got[cur]+" of "+NEED;h.classList.remove("off");
+}
+
+/* ---------- player */
+function load(i){cur=(i+6)%6;a.src="audio/"+TR[cur][1]+".mp3";$("ttl").textContent=TR[cur][0];$("dur").textContent=fmt(TR[cur][2]);$("cur").textContent="0:00";$("seek").value=0;$("seek").style.setProperty("--p","0%");paint();meta()}
+function go(i,p){load(i);if(p)play()}
+function play(){const r=a.play();if(r)r.catch(e=>{if(e.name!=="AbortError")ui()})}
+const step=d=>{const p=!a.paused||a.ended;if(d<0&&a.currentTime>4){a.currentTime=0;return}go(cur+d,p)};
+const P1=$("pi").getAttribute("d"),P2="M6.500 4h3.600a.9.9 0 0 1 .9.9v14.200a.9.9 0 0 1-.9.9H6.500a.9.9 0 0 1-.9-.9V4.900a.9.9 0 0 1 .9-.9zM13.900 4h3.600a.9.9 0 0 1 .9.9v14.200a.9.9 0 0 1-.9.9h-3.600a.9.9 0 0 1-.9-.9V4.900a.9.9 0 0 1 .9-.9z";
+function ui(){const on=!a.paused;$("pi").setAttribute("d",on?P2:P1);$("play").setAttribute("aria-label",on?"Pause":"Play");if("mediaSession"in navigator)navigator.mediaSession.playbackState=on?"playing":"paused";hint()}
+$("play").onclick=()=>a.paused?play():a.pause();
+$("prev").onclick=()=>step(-1);$("next").onclick=()=>step(1);
+a.onplay=a.onpause=ui;
+a.onended=()=>{if(RM.matches&&got[cur]<NEED){got[cur]=NEED;store();finish(cur)}if(cur<5)go(cur+1,true);else{load(0);ui()}};
+a.onerror=()=>{if(a.error&&a.error.code!==1){$("live").textContent="This song could not load.";ui()}};
+const len=()=>isFinite(a.duration)&&a.duration>0?a.duration:TR[cur][2];
+function tick(){if(seeking)return;const p=a.currentTime/len();$("seek").value=p*1000;$("seek").style.setProperty("--p",p*100+"%");$("cur").textContent=fmt(a.currentTime);$("seek").setAttribute("aria-valuetext",fmt(a.currentTime)+" of "+fmt(len()))}
+a.ontimeupdate=()=>{tick();pos()};a.onloadedmetadata=()=>{$("dur").textContent=fmt(len());pos()};
+$("seek").oninput=e=>{seeking=true;const p=e.target.value/1000;e.target.style.setProperty("--p",p*100+"%");$("cur").textContent=fmt(p*len())};
+$("seek").onchange=e=>{const t=e.target.value/1000*len();seeking=false;if(a.readyState)a.currentTime=t;else a.addEventListener("loadedmetadata",()=>{a.currentTime=t},{once:true})};
+addEventListener("keydown",e=>{if(e.code==="Space"&&!/BUTTON|INPUT/.test(e.target.tagName)){e.preventDefault();$("play").click()}});
+function meta(){if(!("mediaSession"in navigator)||!window.MediaMetadata)return;navigator.mediaSession.metadata=new MediaMetadata({title:TR[cur][0],artist:ARTIST,album:ALBUM,artwork:[{src:new URL("cover.jpg",location).href,sizes:"1024x1024",type:"image/jpeg"}]})}
+function pos(){try{navigator.mediaSession.setPositionState({duration:len(),playbackRate:1,position:Math.min(a.currentTime,len())})}catch(e){}}
+if("mediaSession"in navigator)for(const[k,f]of[["play",play],["pause",()=>a.pause()],["previoustrack",()=>step(-1)],["nexttrack",()=>step(1)],["seekto",d=>{a.currentTime=d.seekTime}]])try{navigator.mediaSession.setActionHandler(k,f)}catch(e){}
+$("songs").onclick=()=>$("dlg").showModal();$("close").onclick=()=>$("dlg").close();
+$("dlg").onclick=e=>{if(e.target===$("dlg"))$("dlg").close()};
+/* the title lives above the scene on tall screens, in the panel on wide ones */
+const place=()=>{const wide=innerWidth/innerHeight>=.9;if(wide&&$("hd").parentNode!==document.querySelector("main"))document.querySelector("main").prepend($("hd"));if(!wide&&$("hd").parentNode!==document.body)document.body.append($("hd"))};
+
+/* ---------- the scene: Blender light passes mixed live, snow in the same camera space */
+const cv=$("c");let gl=null,GLOK=false;
+try{gl=cv.getContext("webgl",{alpha:false,antialias:false,powerPreference:"high-performance"})}catch(e){}
+const S={orn:got.map(x=>x>=NEED?1:0),star:allDone()?1:0,lit:0,lvl:.5,flash:0,t:0,mode:""};
+const COMMON=`precision highp float;
+vec3 agx(vec3 c){
+ mat3 M=mat3(.842479062253094,.0423282422610123,.0423756549057051,.0784335999999992,.878468636469772,.0784336,.0792237451477643,.0791661274605434,.879142973793104);
+ mat3 I=mat3(1.19687900512017,-.0528968517574562,-.0529716355144438,-.0980208811401368,1.15190312990417,-.0980434501171241,-.0990297440797205,-.0989611768448433,1.15107367264116);
+ vec3 v=(clamp(log2(M*max(c,vec3(0.))+1e-10),-12.47393,4.026069)+12.47393)/16.5;
+ vec3 a=v*v,b=a*a;v=15.5*b*a-40.14*b*v+31.96*b-6.868*a*v+.4298*a+.1191*v-.00232;
+ float l=dot(v,vec3(.2126,.7152,.0722));v=max(l+1.22*(v-l),0.);v=pow(v,vec3(1.22));return clamp(I*v,0.,1.);}
+`;
+const VS="attribute vec2 p;varying vec2 v;void main(){v=p;gl_Position=vec4(p*2.-1.,0.,1.);}";
+const FS=COMMON+`varying vec2 v;uniform sampler2D sky,light,orn;uniform vec4 fit,crop;uniform vec4 o[7];uniform float asp,t,lit,lvl,twk;uniform vec2 star;
+float h(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
+float w1(vec2 i){float a=h(i),b=h(i+17.3);return sin(t*(.9+2.6*a)+b*6.283);}
+float tk(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(w1(i),w1(i+vec2(1,0)),f.x),mix(w1(i+vec2(0,1)),w1(i+vec2(1,1)),f.x),f.y);}
+vec3 ds(vec3 e){return pow(e,vec3(2.2))*.5;}
+vec3 dl(vec3 e){return (exp2(e*7.912889)-1.)/20.;}
+void main(){
+ vec2 u=vec2(v.x,1.-v.y)*fit.zw+fit.xy;
+ vec3 s=ds(texture2D(sky,u).rgb),b=dl(texture2D(light,u).rgb);float m=0.;
+ vec2 q=(u-crop.xy)/(crop.zw-crop.xy);
+ if(q.x>0.&&q.x<1.&&q.y>0.&&q.y<1.){
+  for(int i=0;i<7;i++){vec2 d=(u-o[i].xy)*vec2(asp,1.);float r=o[i].z;
+   if(i<6){d.y+=clamp(-d.y,0.,r*.55)*.62;m=max(m,o[i].w*(1.-smoothstep(r*1.06,r*1.3,length(d))));}
+   else m=max(m,o[i].w*(1.-smoothstep(r*1.1,r*2.6,length(d))));}
+  if(m>0.){vec3 so=ds(texture2D(orn,vec2(clamp(q.x,.004,.996)*.5,q.y)).rgb),bo=dl(texture2D(orn,vec2(.5+clamp(q.x,.004,.996)*.5,q.y)).rgb);float sb=1.35+1.1*step(u.y,crop.y+.09)*step(abs(u.x-o[6].x)*asp,o[6].z*1.05);s=mix(s,so,m);b=mix(b,bo*sb,m);}
+ }
+ vec2 cg=u*vec2(asp,1.)*46.;float tw=1.+twk*(.42*tk(cg)+.14*tk(cg*.43+9.));
+ float up=smoothstep(0.,.16,lit*1.25-(.66-u.y));
+ vec3 c=s*(1.12-.12*min(lit,1.))+b*up*lvl*max(tw,.2);
+ c=agx(c*1.9);
+ vec2 w=v-.5;c*=1.-.32*dot(w,w);
+ float gr=h(gl_FragCoord.xy*.013+fract(t*7.13))-.5;c+=gr*.022;
+ gl_FragColor=vec4(c,1.);}`;
+/* snow: one quad each. a=xy corner, b=pos px, c=size/stretch/rot/kind, d=colour */
+const VS2=`attribute vec2 k;attribute vec4 b;attribute vec4 q;attribute vec4 d;uniform vec2 res;varying vec2 v;varying vec4 col;varying vec2 kind;varying vec2 su;
+void main(){v=k;float c=cos(q.y),s=sin(q.y);vec2 z=k*b.zw;vec2 p=b.xy+vec2(c*z.x-s*z.y,s*z.x+c*z.y);su=p/res;gl_Position=vec4(su.x*2.-1.,1.-su.y*2.,0.,1.);col=d;kind=q.zw;}`;
+const FS2=COMMON+`varying vec2 v;varying vec4 col;varying vec2 kind;varying vec2 su;uniform sampler2D spr,dep;uniform vec4 fit;
+void main(){
+ float id=floor(kind.x),z=kind.y;vec2 c=v*.5+.5;vec4 o;
+ if(id>99.){ /* gold crystal */
+  float g=id-100.;vec2 a=vec2((g+c.x)*.25,c.y*.66667);
+  vec2 e=clamp(c*1.700-.35,0.,1.);a=vec2((g+e.x)*.25,e.y*.66667);
+  float ins=step(0.,c.x*1.7-.35)*step(c.x*1.7-.35,1.)*step(0.,c.y*1.7-.35)*step(c.y*1.7-.35,1.);
+  vec4 s=texture2D(spr,a)*ins;float r=length(v),gl=exp(-r*r*5.5)*.55*smoothstep(1.,.6,r);
+  vec3 rgb=s.rgb*vec3(1.22,1.02,.72)+vec3(1.,.62,.22)*gl*.62;gl_FragColor=vec4(rgb*col.a,max(s.a,gl*.3)*col.a);return;}
+ if(id>49.){float r=length(v);float g=exp(-r*r*6.)*smoothstep(1.,.5,r);gl_FragColor=vec4(col.rgb*g*col.a,0.);return;}
+ float r=length(v),soft=fract(kind.x);float disc=1.-smoothstep(mix(.35,.80,soft),1.,r);disc*=.82+.18*smoothstep(.3,.85,r)*soft;
+ if(id>0.){vec4 s=texture2D(spr,vec2((id-1.+c.x)*.125,.66667+c.y*.33333));disc=mix(s.a,disc,smoothstep(.15,.6,soft));}
+ vec2 u=su*fit.zw+fit.xy;float D=exp2(texture2D(dep,u).r*6.);disc*=smoothstep(-.35,.25,D-z);
+ float A=disc*col.a;gl_FragColor=vec4(agx(col.rgb*1.9)*A,A*.6);}`;
+function prog(v,f){const p=gl.createProgram();for(const[t,s]of[[gl.VERTEX_SHADER,v],[gl.FRAGMENT_SHADER,f]]){const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(o));gl.attachShader(p,o)}gl.linkProgram(p);if(!gl.getProgramParameter(p,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(p));
+  const u={};return{p,u:n=>u[n]===undefined?u[n]=gl.getUniformLocation(p,n):u[n],a:n=>gl.getAttribLocation(p,n)}}
+const img=s=>new Promise((r,j)=>{const i=new Image;i.onload=()=>r(i);i.onerror=j;i.src=s});
+async function tex(src,pre){const i=await img(src);const t=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t);gl.pixelStorei(gl.UNPACK_COLORSPACE_CONVERSION_WEBGL,gl.NONE);gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL,!!pre);
+  gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,i);for(const[k,v]of[[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE],[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR]])gl.texParameteri(gl.TEXTURE_2D,k,v);return t}
+let A,B,TX={},spr,qb,ib,W=0,H=0,DPR=1,fit=[0,0,1,1],G=null,cam,uiTop=0;
+const CAMS={p:{vh:8,vw:4.5,cx:0,cz:.72},l:{vh:5.7,vw:5.7*16/9,cx:-1.55,cz:1.55}};
+const NMAX=1500,FL=new Float32Array(12*(NMAX+160));let fl=[],gold=[],sparks=[];
+async function plates(m){if(!TX[m])TX[m]=(async()=>{const[s,l,o,d]=await Promise.all(["sky","light","orn","depth"].map(k=>tex(m+"-"+k+".jpg")));return{s,l,o,d}})().catch(e=>{delete TX[m];throw e});return TX[m]}
+function layout(){place();const r=$("scene").getBoundingClientRect();W=r.width;H=r.height;DPR=Math.min(devicePixelRatio||1,2);const w=Math.round(W*DPR),h=Math.round(H*DPR);if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h}
+  const m=innerWidth/innerHeight>=.9?"l":"p";const P=PL[m],ia=P.w/P.h,va=W/H;let sx=1,sy=1;if(va>ia)sy=ia/va;else sx=va/ia;
+  fit=[(1-sx)*(m==="l"?.62:.5),(1-sy)*(m==="l"?.45:.38),sx,sy];cam=CAMS[m];uiTop=m==="p"?document.querySelector(".ui").getBoundingClientRect().top:H*.86;
+  if(S.mode!==m){S.mode=m;plates(m).then(t=>{if(S.mode===m){G=t;cv.classList.add("on")}}).catch(()=>{})}
+  if(!fl.length)seed()}
+/* image uv <-> css px */
+const toPx=(u,v)=>[(u-fit[0])/fit[2]*W,(v-fit[1])/fit[3]*H];
+function seed(){const n=Math.min(NMAX,Math.round(820+W*H/2400));fl=[];const r=Math.random;for(let i=0;i<n;i++){const d=1.05+17*Math.pow(r(),1.15);fl.push({d,x:r(),y:r(),r:.0032+.0052*Math.pow(r(),2.2),v:.75+.55*r(),ph:r()*6.283,w:.6+1.3*r(),vx:0,vy:0,id:1+(r()*8|0),ro:r()*6.283,rs:(r()-.5)*1.6})}}
+/* the finger moves the air */
+const ptr=new Map;let gusts=[];
+const sc=$("scene");
+sc.addEventListener("pointerdown",e=>{ptr.set(e.pointerId,{x:e.clientX,y:e.clientY,t:performance.now()});grab(e.clientX,e.clientY);gusts.push({x:e.clientX,y:e.clientY,vx:0,vy:0,p:70,l:1})});
+addEventListener("pointermove",e=>{let q=ptr.get(e.pointerId);if(!q){if(e.pointerType!=="mouse"||e.target!==cv&&e.target!==sc)return;q={x:e.clientX,y:e.clientY,t:performance.now()};ptr.set(e.pointerId,q)}
+  const n=performance.now(),dt=Math.max(8,n-q.t)/1000,dx=e.clientX-q.x,dy=e.clientY-q.y;if(dt>.25){q.x=e.clientX;q.y=e.clientY;q.t=n;return}
+  const k=e.pointerType==="mouse"&&!e.buttons?.45:1,cl=z=>Math.max(-1500,Math.min(1500,z));gusts.push({x:e.clientX,y:e.clientY,vx:cl(dx/dt)*k,vy:cl(dy/dt)*k,p:0,l:1});if(gusts.length>14)gusts.shift();
+  const st=Math.ceil(Math.hypot(dx,dy)/24);for(let i=1;i<=st;i++)grab(q.x+dx*i/st,q.y+dy*i/st);q.x=e.clientX;q.y=e.clientY;q.t=n});
+for(const k of["pointerup","pointercancel"])addEventListener(k,e=>ptr.delete(e.pointerId));
+/* the game */
+let nextGold=0,gn=0;
+function grab(x,y){for(const g of gold)if(!g.f&&g.a>.3&&Math.hypot(g.x-x,g.y-y)<44){g.f=1e-4;g.k=cur;g.x0=g.x;g.y0=g.y;burst(g.x,g.y,7,60)}}
+function burst(x,y,n,s){for(let i=0;i<n&&sparks.length<90;i++){const a=Math.random()*6.283,v=s*(.4+Math.random());sparks.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-20,l:1,s:3+5*Math.random()})}}
+function finish(i){S.orn[i]=1e-4;const p=ornPx(i);burst(p[0],p[1],22,95);S.flash=1.5;paint();$("live").textContent=ORN[i][0]+" ornament hung. "+got.filter(x=>x>=NEED).length+" of 6.";
+  if(allDone()&&!S.star){S.star=1e-4;S.flash=2.6;const q=starPx();burst(q[0],q[1],50,150);$("live").textContent="All six ornaments hung. The star is lit."}hint()}
+const ornPx=i=>toPx(PL[S.mode].orn[i][0],PL[S.mode].orn[i][1]),starPx=()=>toPx(PL[S.mode].star[0],PL[S.mode].star[1]);
+function land(g){S.flash=Math.max(S.flash,.7);const i=g.k;if(got[i]<NEED){got[i]++;store();if(got[i]>=NEED)finish(i);else{paint();hint()}}const p=ornPx(i);burst(p[0],p[1],6,45)}
+let last=0,run=true;
+function level(){if(a.paused)return .42;const e=ENV["0"+(cur+1)],k=a.currentTime*20,i=Math.floor(k);if(!e||i>=e.length-1)return .5;const v=j=>parseInt(e[j],36)/35;return .62+.85*(v(i)+(v(i+1)-v(i))*(k-i))}
+function frame(now){requestAnimationFrame(frame);if(document.hidden||!G)return;let dt=Math.min(.05,(now-last)/1000||.016);last=now;const still=RM.matches;if(still)dt=0;S.t+=dt;const t=S.t;
+  const want=!a.paused||S.on?1:0;if(!a.paused)S.on=true;const rdt=still?1:dt;S.lit+=(want-S.lit)*Math.min(1,rdt*(S.lit<.98?1.5:1));
+  const lv=still?.85:level();S.lvl+=(lv-S.lvl)*(still?1:Math.min(1,dt*(lv>S.lvl?16:6)));S.flash*=Math.exp(-dt*2.4);const L=S.lvl+S.flash*.55;
+  for(let i=0;i<6;i++)if(S.orn[i]>0&&S.orn[i]<1)S.orn[i]=still?1:Math.min(1,S.orn[i]+dt*1.4);if(S.star>0&&S.star<1)S.star=still?1:Math.min(1,S.star+dt*.8);
+  const P=PL[S.mode],sc_=H/fit[3];
+  gl.viewport(0,0,cv.width,cv.height);gl.disable(gl.BLEND);gl.useProgram(A.p);gl.bindBuffer(gl.ARRAY_BUFFER,qb);const ap=A.a("p");gl.enableVertexAttribArray(ap);if(ext)ext.vertexAttribDivisorANGLE(ap,0);gl.vertexAttribPointer(ap,2,gl.FLOAT,false,0,0);
+  [[G.s,"sky"],[G.l,"light"],[G.o,"orn"]].forEach(([x,n],i)=>{gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,x);gl.uniform1i(A.u(n),i)});
+  gl.uniform4fv(A.u("fit"),fit);gl.uniform4fv(A.u("crop"),P.crop);const o=[];P.orn.forEach((q,i)=>o.push(q[0],q[1],q[2]*P.orad,S.orn[i]));o.push(P.star[0],P.star[1],P.star[2]*.17,S.star);gl.uniform4fv(A.u("o"),o);
+  gl.uniform1f(A.u("asp"),P.w/P.h);gl.uniform1f(A.u("t"),t%600);gl.uniform1f(A.u("lit"),S.lit);gl.uniform1f(A.u("lvl"),L);gl.uniform1f(A.u("twk"),still?0:1);gl.drawArrays(gl.TRIANGLES,0,6);
+  /* snow */
+  for(const g of gusts){g.l-=dt*3.2;g.x+=g.vx*dt*.35;g.y+=g.vy*dt*.35}gusts=gusts.filter(g=>g.l>0);
+  let n=0;const put=(x,y,sx,sy,ro,k,z,r,g,b,al)=>{const j=n*12;FL[j]=x;FL[j+1]=y;FL[j+2]=sx;FL[j+3]=sy;FL[j+4]=0;FL[j+5]=ro;FL[j+6]=k;FL[j+7]=z;FL[j+8]=r;FL[j+9]=g;FL[j+10]=b;FL[j+11]=al;n++};
+  const breeze=.16+.14*Math.sin(t*.23)+.07*Math.sin(t*.61+1),warm=L*Math.min(1,S.lit);
+  const aper=.021;
+  for(const f of fl){const m2p=10/f.d/cam.vh*sc_; /* metres at depth d -> px */
+    const spanX=W+120,spanY=H+120;
+    for(const g of gusts){const dx=f.x*spanX-60-g.x,dy=f.y*spanY-60-g.y,q=dx*dx+dy*dy,R=120;if(q<R*R*4){const w=Math.exp(-q/(R*R))*g.l*Math.min(1,2.6/f.d+.12);const e=Math.sqrt(q)+8;f.vx+=(g.vx*.9+dx/e*g.p*4)*w*dt*4.5;f.vy+=(g.vy*.9+dy/e*g.p*4)*w*dt*4.5}}
+    const dr=Math.exp(-dt*2.1);f.vx*=dr;f.vy*=dr;const mv=62*Math.pow(m2p/87,.58);
+    const vx=(breeze+.2*Math.sin(t*f.w+f.ph))*mv+f.vx,vy=f.v*(.92+.12*Math.sin(t*f.w*1.7+f.ph*2))*mv+f.vy;
+    f.x+=vx*dt/spanX;f.y+=vy*dt/spanY;f.x-=Math.floor(f.x);f.y-=Math.floor(f.y);f.ro+=f.rs*dt;
+    const X=f.x*spanX-60,Y=f.y*spanY-60,coc=aper*Math.abs(9.3-f.d)/9.3*m2p*.5,r0=f.r*m2p*1.25,rad=Math.max(.9,Math.sqrt(r0*r0+coc*coc)),soft=Math.min(.98,coc/(rad+.01));
+    let al=Math.min(1,(r0*r0*2.6+.75)/(rad*rad))*.95;al=Math.max(al,.05);if(rad>9)al*=9/rad;al*=1-.3*soft;
+    /* world position, for the light of the tree */
+    const u=X/W*fit[2]+fit[0],v=Y/H*fit[3]+fit[1],wx=((u-.5)*cam.vw+cam.cx)*f.d/10,wz=1.5+((.5-v)*cam.vh+cam.cz-1.5)*f.d/10,wy=f.d-10;
+    const cone=Math.max(0,Math.hypot(wx,wy)-1.1*Math.max(0,1-Math.max(0,wz)/3.7)),dz=Math.max(0,wz-3.4),q2=cone*cone+dz*dz,wl=warm*.62/(.30+q2);
+    const sp=Math.hypot(vx,vy),str=1+Math.min(1.6,sp*.0042/rad),base=.17;
+    if(str>1.15)put(X,Y,rad*str,rad*(1/Math.sqrt(str)),Math.atan2(vy,vx),soft,f.d,base*.86+wl,base*.98+wl*.56,base*1.25+wl*.22,al);
+    else put(X,Y,rad*1.5*(soft>.5?.67:1),rad*1.5*(soft>.5?.67:1),f.ro,(soft<.5&&rad>1.6?f.id:0)+soft,f.d,base*.86+wl,base*.98+wl*.56,base*1.25+wl*.22,al)}
+  /* gold */
+  if(!a.paused&&!still&&now>nextGold&&gold.length<6){nextGold=now+1700+Math.random()*1100;const l=S.mode==="l"?.36:.1,r=.9;gold.push({x:W*(l+(r-l)*((gn*.618+.21+Math.random()*.12)%1)),y:-30,vy:44+Math.random()*24,ph:Math.random()*6.283,ro:Math.random()*6,id:gn++%4,a:0,s:23+Math.random()*5,vx:0,wy:0,f:0})}
+  for(const g of gold){if(g.f){g.f+=dt/.85;const e=Math.min(1,g.f),q=e*e*(3-2*e),p=ornPx(g.k),cx=(g.x0+p[0])/2+(g.x0<p[0]?-70:70),cy=Math.min(g.y0,p[1])-90;g.x=(1-q)*(1-q)*g.x0+2*q*(1-q)*cx+q*q*p[0];g.y=(1-q)*(1-q)*g.y0+2*q*(1-q)*cy+q*q*p[1];g.ro+=dt*7;g.a=1;if(Math.random()<dt*40)sparks.push({x:g.x,y:g.y,vx:0,vy:12,l:.7,s:3+3*Math.random()});if(g.f>=1){g.dead=1;land(g)}}
+    else{for(const w of gusts){const dx=g.x-w.x,dy=g.y-w.y,q=dx*dx+dy*dy;if(q<40000){const k=Math.exp(-q/14000)*w.l;g.vx+=w.vx*k*dt*1.6;g.wy+=w.vy*k*dt*1.3}}g.vx*=Math.exp(-dt*2);g.wy*=Math.exp(-dt*2);
+      g.x+=(16*Math.sin(t*1.1+g.ph)+g.vx)*dt;g.y+=(g.vy+g.wy)*dt;g.ro+=dt*.5;g.x=Math.max(24,Math.min(W-24,g.x));const lim=uiTop-26;g.a=Math.min(1,g.a+dt*2.5);if(g.y>lim-50)g.a=Math.min(g.a,Math.max(0,(lim-g.y)/50));if(g.y>lim)g.dead=1}
+    const z=g.f?1-.45*Math.min(1,g.f):1;put(g.x,g.y,g.s*1.7*z*(.55+.45*Math.abs(Math.cos(t*.9+g.ph))),g.s*1.7*z,g.ro,100+g.id,0,1,1,1,g.a)}
+  gold=gold.filter(g=>!g.dead);
+  for(const s of sparks){s.l-=dt*1.4;s.vx*=Math.exp(-dt*2);s.vy=s.vy*Math.exp(-dt*2)+26*dt;s.x+=s.vx*dt;s.y+=s.vy*dt;if(s.l>0)put(s.x,s.y,s.s*2,s.s*2,0,50,0,1,.74,.36,s.l)}sparks=sparks.filter(s=>s.l>0);
+  gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);gl.useProgram(B.p);
+  gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,spr);gl.uniform1i(B.u("spr"),0);gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,G.d);gl.uniform1i(B.u("dep"),1);gl.uniform4fv(B.u("fit"),fit);gl.uniform2f(B.u("res"),W,H);
+  const k=B.a("k");gl.bindBuffer(gl.ARRAY_BUFFER,ib);gl.enableVertexAttribArray(k);gl.vertexAttribPointer(k,2,gl.FLOAT,false,0,0);ext.vertexAttribDivisorANGLE(k,0);
+  gl.bindBuffer(gl.ARRAY_BUFFER,vb);gl.bufferSubData(gl.ARRAY_BUFFER,0,FL.subarray(0,n*12));
+  ["b","q","d"].forEach((x,i)=>{const l=B.a(x);gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,4,gl.FLOAT,false,48,i*16);ext.vertexAttribDivisorANGLE(l,1)});
+  ext.drawArraysInstancedANGLE(gl.TRIANGLES,0,6,n);["b","q","d"].forEach(x=>{const l=B.a(x);ext.vertexAttribDivisorANGLE(l,0);gl.disableVertexAttribArray(l)});
+}
+let ext,vb,once=false;
+async function start(){
+  if(!gl||!(ext=gl.getExtension("ANGLE_instanced_arrays")))return;
+  A=prog(VS,FS);B=prog(VS2,FS2);
+  qb=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,qb);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([0,0,1,0,0,1,0,1,1,0,1,1]),gl.STATIC_DRAW);
+  ib=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,ib);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,-1,1,1,-1,1,1]),gl.STATIC_DRAW);
+  vb=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,vb);gl.bufferData(gl.ARRAY_BUFFER,FL.byteLength,gl.DYNAMIC_DRAW);
+  spr=await tex("flakes.webp",true);GLOK=true;TX={};S.mode="";layout();hint();
+  if(once)return;once=true;addEventListener("resize",layout);if(document.fonts)document.fonts.ready.then(layout);
+  /* phones drop the picture memory when the page sits in the background: rebuild it on return */
+  cv.addEventListener("webglcontextlost",e=>{e.preventDefault();cv.classList.remove("on");GLOK=false;G=null});
+  cv.addEventListener("webglcontextrestored",()=>start().catch(()=>{}));
+  requestAnimationFrame(frame)}
+place();load(0);ui();hint();
+start().catch(e=>{console.error(e);GLOK=false;hint()});
+</script>
+</body>
+</html>
