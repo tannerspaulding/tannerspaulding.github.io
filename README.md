@@ -2,7 +2,7 @@
 
 Tanner's site at https://tannerspaulding.com. Published by GitHub Pages straight from the `main` branch on every push. The `CNAME` file sets the custom domain.
 
-- `index.html` and `home/`: the main page, name and links.
+- `index.html` and `home/`: the main page, name with Instagram and LinkedIn icons.
 - `christmas/`: the Christmas album page.
 - `dataviz-lab/`, `datamodel-lab/`, `map/` and `404.html` forward old lab links to the same path on https://labs.tannerspaulding.com.
 

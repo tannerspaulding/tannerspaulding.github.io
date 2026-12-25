@@ -17,85 +17,27 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap" rel="stylesheet">
 <style>
-:root{
-  --bg:#050506; --t1:#fff; --t2:rgba(255,255,255,.66);
-  --font:-apple-system,BlinkMacSystemFont,"Inter",system-ui,"Helvetica Neue",sans-serif;
-  --pad:max(24px,env(safe-area-inset-left,0px));
-  color-scheme:dark;
-}
 *{box-sizing:border-box}
-html{background:var(--bg);-webkit-text-size-adjust:100%}
-body{margin:0;min-height:100svh;background:var(--bg);color:var(--t1);font:400 17px/1.3 var(--font);letter-spacing:-.012em;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-a,button{color:inherit;-webkit-tap-highlight-color:transparent}
-:focus-visible{outline:2px solid #fff;outline-offset:3px;border-radius:4px}
-
-/* Name and links on black, nothing else. */
-main{min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:40px var(--pad) max(44px,calc(env(safe-area-inset-bottom,0px) + 28px))}
-h1{margin:0;font-size:clamp(54px,18vw,92px);line-height:.96;font-weight:700;letter-spacing:-.048em}
-h1 span{display:block}
-nav{display:flex;flex-direction:column;align-items:flex-start;margin:26px -11px 0}
-nav a{display:flex;align-items:center;min-height:46px;padding:0 11px;font-size:20px;font-weight:500;letter-spacing:-.018em;text-decoration:none;white-space:nowrap;transition:opacity .25s}
-nav a:active{opacity:.5}
-@media (min-width:760px){
-  main{padding:40px clamp(40px,6.4vw,120px) clamp(28px,8svh,84px)}
-  h1{font-size:min(11vw,30svh,190px)}
-  nav{flex-direction:row;flex-wrap:wrap;margin-top:clamp(12px,4svh,40px);gap:0 14px}
-}
-@media (hover:hover){nav:hover a{opacity:.5}nav a:hover{opacity:1}}
-
-/* Music */
-dialog{position:fixed;inset:auto 12px max(12px,env(safe-area-inset-bottom,0px));width:auto;max-width:none;margin:0;padding:8px 20px;border:1px solid rgba(255,255,255,.16);border-radius:28px;color:var(--t1);
-  background:rgba(28,28,32,.82);-webkit-backdrop-filter:blur(30px) saturate(1.5);backdrop-filter:blur(30px) saturate(1.5)}
-dialog::backdrop{background:rgba(0,0,0,.5);-webkit-backdrop-filter:blur(7px);backdrop-filter:blur(7px)}
-dialog[open]{animation:up .38s cubic-bezier(.2,.8,.2,1)}
-dialog[open]::backdrop{animation:in .3s}
-@keyframes up{from{opacity:0;transform:translateY(28px)}}
-@keyframes in{from{opacity:0}}
-.top{display:flex;align-items:center;justify-content:space-between;min-height:52px}
-.top h2{margin:0;font-size:20px;font-weight:600;letter-spacing:-.022em}
-.top button{margin-right:-10px;min-height:44px;padding:0 10px;border:0;background:none;font:500 17px/1 var(--font);letter-spacing:-.012em;cursor:pointer}
-dialog ul{list-style:none;margin:0;padding:0}
-dialog li a{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:11px 0;border-top:1px solid rgba(255,255,255,.12);text-decoration:none}
-dialog b{display:block;font-weight:600}
-dialog small{display:block;margin-top:2px;font-size:15px;color:var(--t2)}
-dialog time{flex:none;font-size:15px;color:var(--t2);font-variant-numeric:tabular-nums}
-@media (min-width:760px){dialog{inset:0;width:420px;height:fit-content;margin:auto;padding:12px 26px}}
-
-@media (prefers-reduced-motion:reduce){*,*::before,*::after,::backdrop{animation:none!important;transition:none!important}}
+html{background:#050506;color-scheme:dark;-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100svh;display:grid;place-items:center;padding:24px;background:#050506;color:#fff;
+  font-family:-apple-system,BlinkMacSystemFont,"Inter",system-ui,"Helvetica Neue",sans-serif;-webkit-font-smoothing:antialiased}
+main{text-align:center}
+h1{margin:0;font-size:clamp(30px,10.6vw,132px);font-weight:600;line-height:1.05;letter-spacing:-.045em;white-space:nowrap}
+nav{display:flex;justify-content:center;gap:12px;margin-top:clamp(20px,3.4vw,40px)}
+nav a{display:grid;place-items:center;width:52px;height:52px;color:#fff;opacity:.72;transition:opacity .25s;-webkit-tap-highlight-color:transparent}
+nav a:active{opacity:.4}
+@media (hover:hover){nav a:hover{opacity:1}}
+nav svg{width:25px;height:25px;display:block}
+:focus-visible{outline:2px solid #fff;outline-offset:-2px;border-radius:12px;opacity:1}
 </style>
 </head>
 <body>
 <main>
-  <div class="who">
-    <h1><span>Tanner</span> <span>Spaulding</span></h1>
-    <nav aria-label="Links">
-      <a id="music" href="https://open.spotify.com/album/2EOGEtW1D6JhwII0j3K91O">Music</a>
-      <a href="/christmas/">Christmas album</a>
-      <a href="https://parnoir.club/">Par Noir</a>
-      <a href="https://www.linkedin.com/in/tannerspaulding/">LinkedIn</a>
-      <a href="https://www.instagram.com/_selflessfitness_">Instagram</a>
-    </nav>
-  </div>
+  <h1>Tanner Spaulding</h1>
+  <nav aria-label="Social">
+    <a href="https://www.instagram.com/_selflessfitness_" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2.6" y="2.6" width="18.8" height="18.8" rx="5.4"/><circle cx="12" cy="12" r="4.4"/><circle cx="17.3" cy="6.7" r="1.15" fill="currentColor" stroke="none"/></svg></a>
+    <a href="https://www.linkedin.com/in/tannerspaulding/" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.1 8.7h4.1V21H3.1zM5.15 2.8a2.35 2.35 0 1 1 0 4.7 2.35 2.35 0 0 1 0-4.7zM9.9 8.7h3.9v1.7h.06c.55-1 1.9-2.05 3.9-2.05 4.15 0 4.9 2.6 4.9 6V21h-4.1v-5.9c0-1.4-.03-3.2-2-3.2-2 0-2.3 1.5-2.3 3.1v6H9.9z"/></svg></a>
+  </nav>
 </main>
-<dialog id="list" aria-labelledby="mt">
-  <div class="top"><h2 id="mt">Music</h2><button type="button">Done</button></div>
-  <ul>
-    <li><a href="https://open.spotify.com/album/2EOGEtW1D6JhwII0j3K91O"><span><b>Moraine</b><small>Design Build Maintain</small></span><time>2024</time></a></li>
-    <li><a href="https://open.spotify.com/album/0a5ixTXQlT2MaNnMc52ZJR"><span><b>Solitary Set</b><small>Hummer</small></span><time>2020</time></a></li>
-    <li><a href="https://open.spotify.com/album/2BdQeN5Hsv4z40iAuJzZB8"><span><b>Solitary Set</b><small>The Series Parallel</small></span><time>2019</time></a></li>
-    <li><a href="https://incision.bandcamp.com/album/songs-1996-2000-2"><span><b>Incision</b><small>Songs 1996–2000</small></span></a></li>
-  </ul>
-</dialog>
-<script>
-(function(){
-  var m=document.getElementById('music'),d=document.getElementById('list');
-  if(!d.showModal)return;
-  m.addEventListener('click',function(e){if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();d.showModal()});
-  d.addEventListener('click',function(e){
-    var r=d.getBoundingClientRect(),out=e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom;
-    if(e.target.closest('button')||(e.target===d&&out))d.close();
-  });
-})();
-</script>
 </body>
 </html>
