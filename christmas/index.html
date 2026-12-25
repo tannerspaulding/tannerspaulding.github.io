@@ -36,7 +36,11 @@ button{background:none;border:0;padding:0;cursor:pointer;touch-action:manipulati
 
 #scene{position:fixed;inset:0;height:100vh;height:100lvh;background:#22335a url(p-poster.jpg) 50% 38%/cover no-repeat;touch-action:none;user-select:none;-webkit-user-select:none}
 #c{display:block;width:100%;height:100%;opacity:0;transition:opacity .9s ease}
-#c.on{opacity:1}
+#c.on,#c2{opacity:1}
+/* browsers without 3D: lit photo fades in on play, plain falling snow on top */
+#lit{position:absolute;inset:0;background:50% 38%/cover no-repeat;opacity:0;transition:opacity 1.8s ease}
+.nogl #lit{background-image:url(p-lit.jpg)}.nogl.lights #lit{opacity:1}
+#c2{position:absolute;inset:0;width:100%;height:100%;display:none}.nogl #c2{display:block}.nogl #c{display:none}
 .shade{position:fixed;pointer-events:none;left:0;right:0;bottom:0;height:min(66vh,520px);background:linear-gradient(to top,rgba(9,17,40,.93) 0,rgba(9,17,40,.84) 40%,rgba(9,17,40,.42) 72%,rgba(9,17,40,0))}
 .shade.t{top:0;bottom:auto;height:calc(var(--st) + 96px);background:linear-gradient(to bottom,rgba(12,22,50,.62),rgba(12,22,50,0))}
 
@@ -90,6 +94,7 @@ dialog::backdrop{background:rgba(6,11,27,.45)}
 /* wide screens: the tree stands right, the album sits left */
 @media (min-aspect-ratio:9/10){
   #scene{background-image:url(l-poster.jpg);background-position:62% 45%}
+  .nogl #lit{background-image:url(l-lit.jpg);background-position:62% 45%}
   .shade{top:0;height:auto;right:auto;width:min(62vw,860px);background:linear-gradient(to right,rgba(9,17,40,.86),rgba(9,17,40,.62) 48%,rgba(9,17,40,0))}
   .shade.t{display:none}
   header{position:static;text-align:left;margin:0 0 20px}
@@ -105,7 +110,7 @@ dialog::backdrop{background:rgba(6,11,27,.45)}
 </style>
 </head>
 <body>
-<div id="scene" role="img" aria-label="A lit Christmas tree in a snowy clearing at dusk, with snow falling"><canvas id="c"></canvas></div>
+<div id="scene" role="img" aria-label="A lit Christmas tree in a snowy clearing at dusk, with snow falling"><div id="lit"></div><canvas id="c"></canvas><canvas id="c2"></canvas></div>
 <div class="shade t"></div><div class="shade"></div>
 
 <main class="ui">
@@ -174,7 +179,7 @@ function go(i,p){load(i);if(p)play()}
 function play(){const r=a.play();if(r)r.catch(e=>{if(e.name!=="AbortError")ui()})}
 const step=d=>{const p=!a.paused||a.ended;if(d<0&&a.currentTime>4){a.currentTime=0;return}go(cur+d,p)};
 const P1=$("pi").getAttribute("d"),P2="M6.500 4h3.600a.9.9 0 0 1 .9.9v14.200a.9.9 0 0 1-.9.9H6.500a.9.9 0 0 1-.9-.9V4.900a.9.9 0 0 1 .9-.9zM13.900 4h3.600a.9.9 0 0 1 .9.9v14.200a.9.9 0 0 1-.9.9h-3.600a.9.9 0 0 1-.9-.9V4.900a.9.9 0 0 1 .9-.9z";
-function ui(){const on=!a.paused;$("pi").setAttribute("d",on?P2:P1);$("play").setAttribute("aria-label",on?"Pause":"Play");if("mediaSession"in navigator)navigator.mediaSession.playbackState=on?"playing":"paused";hint()}
+function ui(){const on=!a.paused;if(on)document.body.classList.add("lights");$("pi").setAttribute("d",on?P2:P1);$("play").setAttribute("aria-label",on?"Pause":"Play");if("mediaSession"in navigator)navigator.mediaSession.playbackState=on?"playing":"paused";hint()}
 $("play").onclick=()=>a.paused?play():a.pause();
 $("prev").onclick=()=>step(-1);$("next").onclick=()=>step(1);
 a.onplay=a.onpause=ui;
@@ -221,7 +226,7 @@ void main(){
   for(int i=0;i<7;i++){vec2 d=(u-o[i].xy)*vec2(asp,1.);float r=o[i].z;
    if(i<6){d.y+=clamp(-d.y,0.,r*.55)*.62;m=max(m,o[i].w*(1.-smoothstep(r*1.06,r*1.3,length(d))));}
    else m=max(m,o[i].w*(1.-smoothstep(r*1.1,r*2.6,length(d))));}
-  if(m>0.){vec3 so=ds(texture2D(orn,vec2(clamp(q.x,.004,.996)*.5,q.y)).rgb),bo=dl(texture2D(orn,vec2(.5+clamp(q.x,.004,.996)*.5,q.y)).rgb);float sb=1.35+1.1*step(u.y,crop.y+.09)*step(abs(u.x-o[6].x)*asp,o[6].z*1.05);s=mix(s,so,m);b=mix(b,bo*sb,m);}
+  if(m>0.){vec3 so=ds(texture2D(orn,vec2(clamp(q.x,.004,.996)*.5,q.y)).rgb),bo=dl(texture2D(orn,vec2(.5+clamp(q.x,.004,.996)*.5,q.y)).rgb);float sb=1.35+2.3*step(u.y,crop.y+.09)*step(abs(u.x-o[6].x)*asp,o[6].z*1.05);s=mix(s,so,m);b=mix(b,bo*sb,m);}
  }
  vec2 cg=u*vec2(asp,1.)*46.;float tw=1.+twk*(.42*tk(cg)+.14*tk(cg*.43+9.));
  float up=smoothstep(0.,.16,lit*1.25-(.66-u.y));
@@ -339,8 +344,13 @@ async function start(){
   cv.addEventListener("webglcontextlost",e=>{e.preventDefault();cv.classList.remove("on");GLOK=false;G=null});
   cv.addEventListener("webglcontextrestored",()=>start().catch(()=>{}));
   requestAnimationFrame(frame)}
+function plain(){if(document.body.classList.contains("nogl"))return;document.body.classList.add("nogl");GLOK=false;hint();
+  const c=$("c2"),x=c.getContext("2d"),f=Array.from({length:190},()=>({x:Math.random(),y:Math.random(),r:.7+2.6*Math.random()**2.4,p:Math.random()*6.3}));let l=0;
+  const fit=()=>{place();c.width=innerWidth;c.height=$("scene").clientHeight};fit();addEventListener("resize",fit);
+  const draw=n=>{const dt=Math.min(.05,(n-l)/1000);l=n;if(!document.hidden){x.clearRect(0,0,c.width,c.height);for(const q of f){if(!RM.matches){q.y+=(26+q.r*22)*dt/c.height;q.x+=(8+12*Math.sin(n/1400+q.p))*dt/c.width;if(q.y>1.02){q.y=-.02;q.x=Math.random()}if(q.x>1.02)q.x=-.02}
+    x.globalAlpha=Math.min(.85,.35+.5/q.r);x.fillStyle="#e6edfb";x.beginPath();x.arc(q.x*c.width,q.y*c.height,q.r,0,7);x.fill()}}requestAnimationFrame(draw)};requestAnimationFrame(draw)}
 place();load(0);ui();hint();
-start().catch(e=>{console.error(e);GLOK=false;hint()});
+start().then(()=>{if(!GLOK)plain()}).catch(e=>{console.error(e);plain()});
 </script>
 </body>
 </html>
